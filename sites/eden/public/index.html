@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171c16" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Éden Recepções — Espaços e buffet em Natal, RN</title>
+    <meta
+      name="description"
+      content="Conheça os salões e o buffet do Grupo Éden em Natal e solicite um orçamento para o seu casamento, aniversário ou evento corporativo."
+    />
+    <link rel="icon" href="marca.svg" />
+    <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/pinyon.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="experiencia.css" />
+    <script src="gsap.js" defer></script>
+    <script src="ScrollTrigger.js" defer></script>
+    <script src="comum.js" defer></script>
+    <script src="movimento.js" defer></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body class="eden">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <main>
+      <section id="inicio" class="hero">
+        <div id="slides" aria-hidden="true">
+          <img
+            class="current"
+            src="images/casamento.webp"
+            alt=""
+            width="1672"
+            height="941"
+            fetchpriority="high"
+          />
+          <img src="images/eden.webp" alt="" width="1672" height="941" fetchpriority="low" />
+          <img src="images/betel.webp" alt="" width="1672" height="941" fetchpriority="low" />
+          <img src="images/buffet.webp" alt="" width="1672" height="941" fetchpriority="low" />
+        </div>
+        <header>
+          <a href="#inicio" class="brand"
+            ><img src="marca.svg" width="64" height="72" alt="" /><span
+              >ÉDEN <small>RECEPÇÕES</small></span
+            ></a
+          >
+          <nav id="links" aria-label="Navegação principal">
+            <a href="#espacos">Espaços</a>
+            <a href="#gastronomia">Gastronomia</a>
+            <a href="#sobre">Sobre o Éden</a>
+            <a href="#contato">Contato</a>
+          </nav>
+          <a class="outline whatsapp-link" data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            ><i data-icon="whatsapp"></i>WhatsApp</a
+          >
+          <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">
+            <i data-icon="menu"></i>
+          </button>
+        </header>
+        <div class="welcome" id="conteudo" tabindex="-1">
+          <p class="location"><i data-icon="pin"></i>Natal, Rio Grande do Norte</p>
+          <h1>
+            <span class="headline-line"><span>O seu dia,</span></span>
+            <span class="signature">no Éden.</span>
+          </h1>
+          <p class="intro">
+            Espaços e buffet para casamentos, festas de 15 anos e eventos corporativos em Natal.
+          </p>
+          <div class="hero-actions">
+            <button class="primary" data-quote>
+              Solicitar orçamento<i data-icon="arrow-up-right"></i>
+            </button>
+            <a class="talk" href="#espacos">Ver espaços<i data-icon="down"></i></a>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <div class="control">
+            <button class="circle" data-move="-1" aria-label="Foto anterior">
+              <i data-icon="left"></i>
+            </button>
+            <button class="circle" data-move="1" aria-label="Próxima foto">
+              <i data-icon="right"></i>
+            </button>
+            <div class="counter" aria-live="polite" aria-atomic="true">
+              <span id="position">01</span><span class="track"><b></b></span
+              ><span class="sr-only"> de </span>04
+              <span class="sr-only" id="rotulo-cena">A primeira dança</span>
+            </div>
+          </div>
+          <a href="#planejar" class="descend" aria-label="Planejar o evento"
+            ><i data-icon="south"></i
+          ></a>
+          <button class="gallery-link" data-gallery>
+            <span class="prints" aria-hidden="true">
+              <img src="images/betel.webp" width="56" height="42" alt="" />
+              <img src="images/eden.webp" width="56" height="42" alt="" />
+            </span>
+            Ver galeria<i data-icon="expand"></i>
+          </button>
+        </div>
+      </section>
+      <section id="planejar" class="booking" aria-labelledby="booking-title">
+        <h2 id="booking-title">Que festa você imagina?</h2>
+        <div class="planner" aria-label="Planeje seu evento">
+          <button class="pick" data-field="tipo">
+            <i data-icon="glasses"></i><span>Tipo de evento<strong id="vTipo">Selecione</strong></span
+            ><i data-icon="down"></i>
+          </button>
+          <button class="pick" data-field="data">
+            <i data-icon="calendar"></i
+            ><span>Data do evento<strong id="vData">Escolha a data</strong></span
+            ><i data-icon="down"></i>
+          </button>
+          <button class="pick" data-field="pessoas">
+            <i data-icon="people"></i><span>Convidados<strong id="vPessoas">Quantidade</strong></span
+            ><i data-icon="down"></i>
+          </button>
+          <a class="primary" data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            ><i data-icon="whatsapp"></i>Pedir orçamento</a
+          >
+        </div>
+        <p class="note">
+          O WhatsApp abre com os dados da festa. Toque em Enviar para pedir o orçamento.
+        </p>
+      </section>
+      <section id="espacos" class="section">
+        <div class="section-heading">
+          <h2>Conheça os espaços</h2>
+          <p>
+            Escolha um salão para a sua proposta ou peça à equipe uma indicação para o tamanho da sua
+            festa.
+          </p>
+        </div>
+        <div class="venues">
+          <article>
+            <button class="photo" data-gallery="1" aria-label="Ampliar inspiração de festa à noite">
+              <img
+                src="images/eden.webp"
+                width="1672"
+                height="941"
+                loading="lazy"
+                alt="Inspiração de salão à noite com flores e lustres de cristal"
+              /><i data-icon="expand"></i>
+            </button>
+            <div>
+              <h3>Éden Recepções</h3>
+              <button class="text-link" data-quote="Éden">
+                Pedir orçamento<i data-icon="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+          <article>
+            <button class="photo" data-gallery="2" aria-label="Ampliar inspiração de festa de dia">
+              <img
+                src="images/betel.webp"
+                width="1672"
+                height="941"
+                loading="lazy"
+                alt="Inspiração de mesa posta em uma recepção de dia"
+              /><i data-icon="expand"></i>
+            </button>
+            <div>
+              <h3>Betel Recepções</h3>
+              <button class="text-link" data-quote="Betel">
+                Pedir orçamento<i data-icon="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+        <small class="note"
+          >Imagens ilustrativas da proposta visual. Solicite fotos reais dos espaços à equipe.</small
+        >
+      </section>
+      <section id="gastronomia" class="feature">
+        <button class="photo" data-gallery="3" aria-label="Ampliar inspiração de prato">
+          <img
+            src="images/buffet.webp"
+            width="1672"
+            height="941"
+            alt="Inspiração de risoto com camarões"
+            loading="lazy"
+          /><i data-icon="expand"></i>
+        </button>
+        <div>
+          <h2>À mesa com o Éden</h2>
+          <p>
+            Um coquetel para circular entre amigos ou um jantar à mesa? Combine o serviço de buffet com o
+            ritmo da sua festa.
+          </p>
+          <div class="tasting">
+            <details open>
+              <summary>Coquetel <i data-icon="plus"></i></summary>
+              <p>
+                Pequenas porções para receber os convidados. Peça sugestões de finger food para
+                acompanhar as bebidas.
+              </p>
+            </details>
+            <details>
+              <summary>Jantar <i data-icon="plus"></i></summary>
+              <p>
+                Converse com a equipe sobre entradas, prato principal, acompanhamentos e opções para
+                convidados com restrições alimentares.
+              </p>
+            </details>
+          </div>
+          <button class="outline" data-quote>
+            Consultar o buffet<i data-icon="arrow-up-right"></i>
+          </button>
+        </div>
+      </section>
+      <section class="feature reverse" id="sobre">
+        <button class="photo" data-gallery="0" aria-label="Ampliar inspiração de casamento">
+          <img
+            src="images/casamento.webp"
+            width="1672"
+            height="941"
+            loading="lazy"
+            alt="Noivos dançando no jardim ao entardecer"
+          /><i data-icon="expand"></i>
+        </button>
+        <div>
+          <h2>Mais de 30 anos em Natal</h2>
+          <p>
+            Da primeira dança às bodas, o Grupo Éden reúne famílias e amigos em Natal. Organizamos o
+            espaço e o buffet para casamentos, festas de 15 anos, formaturas e encontros corporativos.
+          </p>
+          <button class="primary" data-quote>
+            Solicitar orçamento<i data-icon="arrow-up-right"></i>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer id="contato">
+      <a class="brand" href="#inicio"
+        ><img src="marca.svg" width="64" height="72" alt="" /><span
+          >ÉDEN <small>RECEPÇÕES</small></span
+        ></a
+      >
+      <div>
+        <strong>Em Natal, RN</strong
+        ><a
+          href="https://www.google.com/maps/search/?api=1&query=Eden+Recepcoes+Antoine+de+Saint+Exupery+1035+Natal+RN"
+          target="_blank"
+          rel="noopener"
+          >Av. Antoine de Saint-Exupéry, 1035 ↗</a
+        >
+      </div>
+      <div>
+        <strong>Contato</strong><a data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os.">WhatsApp ↗</a
+        ><a href="https://www.instagram.com/grupoeden_/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+      <div>
+        <strong>Orçamento</strong>
+        <button data-quote>Informar dados do evento ↗</button>
+      </div>
+      <small
+        >Conceito independente para o Grupo Éden Recepções • Imagens ilustrativas geradas por IA •
+        Demonstração • Sem reservas reais.</small
+      >
+    </footer>
+    <dialog id="picker" aria-labelledby="pick-title"></dialog>
+    <dialog id="sheet" aria-labelledby="sheet-title">
+      <button class="circle close" data-close aria-label="Fechar" type="button">
+        <i data-icon="x"></i>
+      </button>
+      <div class="eyebrow">Éden Recepções</div>
+      <h2 id="sheet-title">Seu orçamento</h2>
+      <form id="order" method="dialog">
+        <label
+          >Seu nome<input
+            name="nome"
+            autocomplete="name"
+            required
+            minlength="2"
+            maxlength="90"
+            placeholder="Como podemos chamar você?"
+        /></label>
+        <div class="choice-grid">
+          <label
+            >Tipo de evento<select required name="tipo">
+              <option value="">Selecione</option>
+            </select></label
+          >
+          <label
+            >Convidados<input
+              name="pessoas"
+              inputmode="numeric"
+              type="number"
+              min="1"
+              max="9999"
+              required
+              placeholder="Quantidade"
+          /></label>
+          <label>Data (opcional)<input name="data" type="date" max="9999-12-31" /></label>
+          <label>Espaço<select name="local"></select></label>
+        </div>
+        <label
+          >Telefone com DDD (opcional)<input
+            name="telefone"
+            type="tel"
+            autocomplete="tel"
+            maxlength="20"
+            placeholder="(84) 99999-9999"
+        /></label>
+        <label
+          >Detalhes (opcional)<textarea
+            name="detalhes"
+            maxlength="1000"
+            placeholder="Conte o que você imagina para o evento."
+          ></textarea>
+        </label>
+        <div class="error" role="alert"></div>
+        <p class="note" id="passo">
+          A mensagem vai abrir no WhatsApp do Éden. Confira os dados e toque em Enviar.
+        </p>
+        <button type="submit" class="primary" aria-describedby="passo">
+          <i data-icon="whatsapp"></i>Continuar no WhatsApp
+        </button>
+      </form>
+    </dialog>
+    <dialog id="gallery" aria-label="Galeria de inspirações">
+      <button class="circle close" aria-label="Fechar galeria" data-close><i data-icon="x"></i></button>
+      <button data-move="-1" class="circle" aria-label="Foto anterior"><i data-icon="left"></i></button>
+      <figure>
+        <div class="frame"><img alt="" id="full-photo" /></div>
+        <figcaption aria-live="polite"></figcaption>
+      </figure>
+      <button data-move="1" class="circle" aria-label="Próxima foto"><i data-icon="right"></i></button>
+    </dialog>
+  </body>
+</html>

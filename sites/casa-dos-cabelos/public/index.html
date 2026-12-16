@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffaf8" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Casa dos Cabelos e das Perucas | Campo Grande, MS</title>
+    <meta
+      name="description"
+      content="Explore perucas, próteses capilares e apliques. Escolha o estilo e peça um orçamento à Casa dos Cabelos e das Perucas pelo WhatsApp."
+    />
+    <link rel="icon" href="marca.svg" />
+    <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/bodoni-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="images/ondas.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="inicio">
+    <a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="mast">
+      <div class="wrap head">
+        <a href="#inicio" class="brand" translate="no"
+          ><img alt="" src="marca.svg" width="64" height="68" /><span
+            >Casa dos Cabelos <small>e das Perucas</small></span
+          ></a
+        >
+        <nav id="nav" aria-label="Principal">
+          <a href="#inicio" aria-current="location">Início</a>
+          <a href="#catalogo">Catálogo</a>
+          <a href="#atendimento">Atendimento</a>
+          <a href="#duvidas">Dúvidas</a>
+        </nav>
+        <div class="tools">
+          <button type="button" class="circle wish" id="saved" aria-label="Meus favoritos">
+            <i data-i="heart"></i><b hidden></b>
+          </button>
+          <a
+            class="pill small"
+            aria-label="Falar pelo WhatsApp"
+            href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            data-talk
+            ><i data-i="whatsapp"></i>WhatsApp</a
+          >
+          <button
+            id="hamburger"
+            class="circle"
+            aria-controls="nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <i data-i="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="principal">
+      <section class="hero" aria-label="Modelos em destaque">
+        <div class="looks" aria-hidden="true">
+          <img
+            class="active"
+            src="images/ondas.webp"
+            width="1536"
+            height="1024"
+            alt=""
+            fetchpriority="high"
+          />
+          <img src="images/cachos.webp" width="1536" height="1024" alt="" fetchpriority="low" />
+          <img src="images/liso.webp" width="1536" height="1024" alt="" fetchpriority="low" />
+        </div>
+        <div class="wrap hero-layout">
+          <div class="message">
+            <p class="location"><i data-i="pin"></i>Campo Grande, MS</p>
+            <h1><span>Seu cabelo,</span> <em>do seu jeito.</em></h1>
+            <p class="intro">
+              Perucas, próteses capilares e apliques em fios naturais ou fibra premium, com atendimento
+              individual.
+            </p>
+            <div class="actions">
+              <button type="button" data-budget class="pill">
+                <i data-i="whatsapp"></i>Pedir orçamento
+              </button>
+              <a class="plain" href="#catalogo">Ver catálogo<i data-i="down"></i></a>
+            </div>
+          </div>
+          <div class="showcase">
+            <button id="current">
+              <span class="plus"><i data-i="plus"></i></span><span class="sr">Ver detalhes de </span
+              ><span aria-live="polite" id="look-name">Ondas de chocolate</span>
+            </button>
+            <div class="navigation">
+              <button class="circle" data-direction="-1" aria-label="Modelo anterior">
+                <i data-i="left"></i>
+              </button>
+              <button class="circle" data-direction="1" aria-label="Próximo modelo">
+                <i data-i="right"></i>
+              </button>
+            </div>
+          </div>
+          <div class="steps" role="group" aria-label="Escolha um destaque"></div>
+        </div>
+      </section>
+      <div class="perks">
+        <ul class="wrap">
+          <li><i data-i="calendar"></i>Atendimento com hora marcada</li>
+          <li><i data-i="strands"></i>Fios naturais e fibra premium</li>
+          <li><i data-i="truck"></i>Envio para todo o Brasil</li>
+        </ul>
+      </div>
+      <section class="wrap section collection" id="catalogo" aria-labelledby="catalog-title">
+        <div class="catalog-head">
+          <h2 id="catalog-title">Catálogo de modelos</h2>
+          <div class="filters" role="group" aria-label="Filtrar por tipo de peça">
+            <button aria-pressed="true">Todos</button><button aria-pressed="false">Perucas</button
+            ><button aria-pressed="false">Próteses</button><button aria-pressed="false">Apliques</button>
+          </div>
+        </div>
+        <p class="sr" id="feedback" role="status"></p>
+        <div id="models"></div>
+        <p class="caption">
+          Fotos ilustrativas. Consulte as cores, os tamanhos e a disponibilidade pelo WhatsApp.
+        </p>
+        <button type="button" id="compare" class="pill" hidden>
+          <i data-i="heart"></i><span></span>
+        </button>
+      </section>
+      <section class="consult" id="atendimento" aria-labelledby="consult-title">
+        <div class="consult-photo">
+          <img
+            src="images/atendimento.webp"
+            width="1536"
+            height="1024"
+            loading="lazy"
+            alt="Mechas em tons de castanho, mel e loiro para comparar as cores"
+          />
+        </div>
+        <div class="copy">
+          <h2 id="consult-title">Que tal <em>experimentar?</em></h2>
+          <p>
+            No atendimento individual, você pode comparar tons, sentir a textura dos fios e experimentar
+            as peças. Combine um horário com a equipe antes de visitar a loja.
+          </p>
+          <a
+            class="address"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Treze+de+Maio+2198+Centro+Campo+Grande+MS"
+            rel="noopener noreferrer"
+            target="_blank"
+            ><i data-i="pin"></i><span>Rua Treze de Maio, 2198<br />Centro, Campo Grande, MS</span
+            ><i data-i="external"></i
+          ></a>
+          <button type="button" class="pill" id="schedule">
+            <i data-i="calendar"></i>Agendar atendimento
+          </button>
+        </div>
+      </section>
+      <section class="wrap section questions" id="duvidas" aria-labelledby="faq-title">
+        <div>
+          <h2 id="faq-title">Dúvidas frequentes</h2>
+          <a class="plain" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." data-talk
+            >Falar com a equipe<i data-i="external"></i
+          ></a>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Qual peça combina com o que eu procuro?<i data-i="plus"></i></summary>
+            <p>
+              A peruca cobre a cabeça toda. A prótese de topo acrescenta cobertura em uma área
+              específica. Para dar volume ou comprimento ao cabelo, vale conhecer os apliques.
+            </p>
+          </details>
+          <details>
+            <summary>Posso pedir uma cor diferente da foto?<i data-i="plus"></i></summary>
+            <p>
+              Sim. Abra o modelo, escolha a cor que prefere e peça o orçamento. A equipe pode mostrar as
+              opções disponíveis e verificar a possibilidade de encomenda.
+            </p>
+          </details>
+          <details>
+            <summary>Como peço o valor de mais de um modelo?<i data-i="plus"></i></summary>
+            <p>
+              Marque o coração nas peças que deseja comparar. Abra os favoritos e escolha “Orçar
+              favoritos”. O WhatsApp abre com sua lista pronta para enviar.
+            </p>
+          </details>
+          <details>
+            <summary>Vocês enviam para outras cidades?<i data-i="plus"></i></summary>
+            <p>
+              Sim, há envio para todo o Brasil. Informe sua cidade e seu estado nas observações do
+              orçamento para consultar frete e prazo.
+            </p>
+          </details>
+          <details>
+            <summary>Preciso marcar horário para visitar a loja?<i data-i="plus"></i></summary>
+            <p>
+              Sim. Use “Agendar atendimento” para sugerir uma data e um período pelo WhatsApp. Aguarde a
+              confirmação da equipe antes de ir à loja.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-top">
+          <a href="#inicio" class="brand" translate="no"
+            ><img alt="" src="marca.svg" width="64" height="68" /><span
+              >Casa dos Cabelos <small>e das Perucas</small></span
+            ></a
+          >
+          <a href="#catalogo">Catálogo</a>
+          <a href="#atendimento">Como chegar</a>
+          <a class="plain" data-talk href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            ><i data-i="whatsapp"></i>WhatsApp</a
+          >
+          <a href="#inicio" class="circle" aria-label="Voltar ao início"><i data-i="up"></i></a>
+        </div>
+        <small
+          >Proposta independente de site para a Casa dos Cabelos e das Perucas. Imagens ilustrativas
+          geradas por IA.</small
+        >
+      </div>
+    </footer>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <noscript
+      >Para consultar modelos e preços,
+      <a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os.">fale com a loja no WhatsApp</a>.</noscript
+    >
+  </body>
+</html>

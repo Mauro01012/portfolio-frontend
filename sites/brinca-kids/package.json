@@ -1,0 +1,8 @@
+{
+  "name": "brinca-kids",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node servidor.js"
+  }
+}

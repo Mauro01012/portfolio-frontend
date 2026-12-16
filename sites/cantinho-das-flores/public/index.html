@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff0bf" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Cantinho das Flores | Floricultura em Embu das Artes</title>
+    <meta
+      name="description"
+      content="Inspire-se com buquês, arranjos, cestas e presentes. Peça um orçamento pelo WhatsApp para entrega ou retirada em Embu das Artes."
+    />
+    <link rel="icon" href="flor.svg" />
+    <link rel="preload" as="image" href="images/buque.webp" fetchpriority="high" />
+    <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="vendor/gsap.min.js"></script>
+    <script defer src="vendor/ScrollTrigger.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="inicio">
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <header id="cabecalho">
+      <div class="wrap top">
+        <a class="brand" href="#inicio" aria-label="Cantinho das Flores, início"
+          ><img src="flor.svg" width="62" height="62" alt="" /><span translate="no"
+            >Cantinho<br />das Flores</span
+          ></a
+        >
+        <nav id="nav" aria-label="Principal">
+          <a href="#catalogo">Catálogo</a><a href="#ocasioes">Por ocasião</a
+          ><a href="#loja">Nossa loja</a><a href="#duvidas">Dúvidas</a>
+        </nav>
+        <div class="tools">
+          <button
+            type="button"
+            class="circle"
+            id="saved"
+            aria-label="Meus favoritos"
+            aria-haspopup="dialog"
+            title="Meus favoritos"
+          >
+            <i data-icon="heart"></i><span id="count" hidden></span>
+          </button>
+          <a class="pill line" data-chat href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            ><i data-icon="whatsapp"></i>WhatsApp</a
+          >
+          <button class="circle" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+            <i data-icon="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="title">
+        <div class="wrap stage">
+          <div class="copy">
+            <p class="location"><i data-icon="pin"></i>Embu das Artes, SP</p>
+            <h1 id="title">
+              <span class="first"
+                >Flores para<svg class="rays" viewBox="0 0 58 58" aria-hidden="true">
+                  <path d="M8 29Q9 18 17 4M22 35Q36 20 46 17M28 48Q42 44 55 48" /></svg></span
+              ><br /><span
+                >fazer
+                <span class="smile"
+                  >sorrir.<svg viewBox="0 0 270 32" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M6 5 C48 30 153 38 260 6 C174 25 87 32 6 5Z" />
+                    <path d="M254 2q10 .2 13 11" /></svg></span
+              ></span>
+            </h1>
+            <p class="lead">
+              Buquês, arranjos e cestas feitos à&nbsp;mão, com entrega em Embu das Artes.
+            </p>
+            <div class="actions">
+              <button type="button" data-quote class="pill main">
+                <i data-icon="whatsapp"></i>Pedir orçamento
+              </button>
+              <a href="#catalogo" class="text-link">Ver catálogo<i data-icon="down"></i></a>
+            </div>
+          </div>
+          <button
+            class="arrangement"
+            type="button"
+            data-product="jardim"
+            aria-label="Ver detalhes do Buquê Jardim"
+            aria-haspopup="dialog"
+          >
+            <span class="bunch"
+              ><img
+                src="images/buque.webp"
+                alt="Buquê de rosas cor-de-rosa e coral, margaridas e flores amarelas, com um laço de cetim"
+                fetchpriority="high"
+                width="1254"
+                height="1254"
+            /></span>
+            <span class="signature"
+              >Buquê Jardim<svg viewBox="0 0 105 52" aria-hidden="true">
+                <path
+                  d="M3 12c23 32 62 31 56 7-6-18-34 11-6 22 12 5 32-1 47-21m-17 3 18-6-3 18"
+                /></svg></span
+            ><span class="plus circle"><i data-icon="plus"></i></span>
+          </button>
+        </div>
+      </section>
+      <section id="catalogo" class="wrap section">
+        <div class="catalog-head">
+          <h2>Escolha seu presente</h2>
+          <div class="filters" role="group" aria-label="Filtrar por categoria">
+            <button type="button" data-category="Todos" aria-pressed="true">Todos</button
+            ><button type="button" data-category="Buquês" aria-pressed="false">Buquês</button
+            ><button type="button" data-category="Arranjos" aria-pressed="false">Arranjos</button
+            ><button type="button" data-category="Cestas" aria-pressed="false">Cestas</button
+            ><button type="button" data-category="Presentes" aria-pressed="false">Presentes</button>
+          </div>
+          <div class="occasion-filter" hidden>
+            <span></span><button class="chip" id="reset"><i data-icon="close"></i>Limpar filtro</button>
+          </div>
+        </div>
+        <div class="sr" role="status" id="results"></div>
+        <div id="grid"></div>
+        <noscript
+          ><a class="pill main" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            >Pedir orçamento pelo WhatsApp</a
+          ></noscript
+        >
+        <p class="note">
+          Imagens ilustrativas. As flores e os itens de cada presente variam conforme a disponibilidade.
+        </p>
+        <button class="text-link open-list" hidden><i data-icon="heart"></i>Ver meus favoritos</button>
+      </section>
+      <section id="ocasioes">
+        <div class="wrap occasion-layout section">
+          <div class="picture">
+            <img
+              src="images/atelie.webp"
+              alt="Mãos de uma florista atando um laço de cetim ao redor das flores"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="occasions-copy">
+            <h2>Qual é a ocasião?</h2>
+            <p>Escolha um motivo para ver sugestões de presentes.</p>
+            <div id="occasions"></div>
+            <button class="text-link" data-quote>
+              Quero algo personalizado<i data-icon="external"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section info">
+        <div id="loja">
+          <img class="stamp" src="flor.svg" width="64" height="64" alt="" loading="lazy" />
+          <h2>Nossa loja</h2>
+          <p>No centro de Embu das Artes</p>
+          <address>
+            Rua Andrônico dos Prazeres Gonçalves, 28<br />Centro, Embu das Artes, SP<br />CEP 06803-415
+          </address>
+          <a
+            href="https://www.google.com/maps/search/?api=1&amp;query=Floricultura+Cantinho+das+Flores+R.+Andr%C3%B4nico+dos+Prazeres+Gon%C3%A7alves+28+Embu+das+Artes+SP"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pill line"
+            ><i data-icon="pin"></i>Como chegar</a
+          >
+          <div class="contacts">
+            <a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." data-chat
+              ><i data-icon="whatsapp"></i>WhatsApp</a
+            >
+            <a
+              href="https://www.instagram.com/cantinhodasfloresembu/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-icon="instagram"></i>@cantinhodasfloresembu</a
+            >
+          </div>
+        </div>
+        <div id="duvidas">
+          <h2>Dúvidas frequentes</h2>
+          <details>
+            <summary>Como faço um orçamento?<i data-icon="plus"></i></summary>
+            <p>
+              Escolha um presente ou peça uma sugestão. Preencha o que já souber, confira a mensagem no
+              WhatsApp e toque em Enviar. A floricultura responde com as opções e os valores.
+            </p>
+          </details>
+          <details>
+            <summary>Posso consultar mais de um presente?<i data-icon="plus"></i></summary>
+            <p>
+              Toque no coração dos modelos que você gostou. Abra os favoritos e escolha “Orçar favoritos”
+              para comparar os valores em uma só conversa.
+            </p>
+          </details>
+          <details>
+            <summary>A floricultura entrega no meu bairro?<i data-icon="plus"></i></summary>
+            <p>
+              Informe o bairro e a cidade junto com a data desejada. A loja confirma a região atendida, o
+              horário e o valor da entrega pelo WhatsApp. Você também pode pedir para retirar na loja.
+            </p>
+          </details>
+          <details>
+            <summary>Dá para escolher as flores e as cores?<i data-icon="plus"></i></summary>
+            <p>
+              Sim, deixe suas preferências nas observações. As fotos servem de inspiração. A equipe
+              consulta as flores disponíveis e sugere combinações dentro da sua faixa de valor.
+            </p>
+          </details>
+          <details>
+            <summary>O orçamento confirma o pedido?<i data-icon="plus"></i></summary>
+            <p>
+              O orçamento inicia a conversa. Aguarde a confirmação dos itens, do valor e do horário pela
+              equipe antes de considerar o pedido fechado.
+            </p>
+          </details>
+          <button class="pill main" data-quote><i data-icon="whatsapp"></i>Pedir orçamento</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-row">
+        <a class="brand" href="#inicio" aria-label="Cantinho das Flores, início"
+          ><img src="flor.svg" width="62" height="62" alt="" /><span translate="no"
+            >Cantinho<br />das Flores</span
+          ></a
+        >
+        <span
+          >Demonstração independente para o Cantinho das Flores.<br />Imagens ilustrativas geradas por
+          IA.</span
+        ><a href="#inicio" class="circle" aria-label="Voltar ao início"><i data-icon="up"></i></a>
+      </div>
+    </footer>
+    <div id="notice" role="status"></div>
+    <dialog id="item" aria-labelledby="item-title">
+      <button class="circle dismiss" type="button" data-close aria-label="Fechar">
+        <i data-icon="close"></i>
+      </button>
+      <div class="item-content">
+        <img id="item-img" alt="" width="621" height="621" />
+        <div class="item-copy">
+          <p id="item-type"></p>
+          <h2 id="item-title"></h2>
+          <p id="description"></p>
+          <p class="hint">Imagem ilustrativa. Consulte as opções disponíveis para a sua data.</p>
+          <button type="button" class="pill main" id="item-quote">
+            <i data-icon="whatsapp"></i>Pedir orçamento
+          </button>
+          <button type="button" class="save-text" id="save-item" aria-pressed="false">
+            <i data-icon="heart"></i><span>Salvar nos favoritos</span>
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="favorites" aria-labelledby="fav-title" class="sheet">
+      <button class="circle dismiss" type="button" data-close aria-label="Fechar">
+        <i data-icon="close"></i>
+      </button>
+      <h2 id="fav-title">Meus favoritos</h2>
+      <p class="explain"></p>
+      <div id="fav-list"></div>
+      <button id="compare" class="pill main"><i data-icon="whatsapp"></i>Orçar favoritos</button>
+      <a class="text-link" id="browse" href="#catalogo">Ver catálogo<i data-icon="right"></i></a>
+    </dialog>
+    <dialog id="quote" class="sheet" aria-labelledby="quote-title">
+      <button class="circle dismiss" type="button" data-close aria-label="Fechar">
+        <i data-icon="close"></i>
+      </button>
+      <h2 id="quote-title">Pedir orçamento</h2>
+      <p class="explain">Preencha o que já souber. Todos os campos são opcionais.</p>
+      <form method="dialog">
+        <div id="selection" hidden></div>
+        <div class="pair">
+          <label
+            >Ocasião<select name="ocasiao" autocomplete="off">
+              <option value="">A combinar</option>
+              <option>Aniversário</option>
+              <option>Romance</option>
+              <option>Agradecimento</option>
+              <option>Só porque sim</option>
+              <option>Nascimento</option>
+              <option>Outra</option>
+            </select></label
+          >
+          <label
+            >Quanto quer gastar?<select name="valor" autocomplete="off">
+              <option value="">A combinar</option>
+              <option>Até R$ 100</option>
+              <option>R$ 100 a R$ 200</option>
+              <option>R$ 200 a R$ 350</option>
+              <option>Acima de R$ 350</option>
+            </select></label
+          >
+        </div>
+        <fieldset>
+          <legend>Como prefere receber?</legend>
+          <label
+            ><input type="radio" name="modo" value="Entrega" checked /><span
+              ><i data-icon="truck"></i>Entrega</span
+            ></label
+          >
+          <label
+            ><input type="radio" name="modo" value="Retirada na loja" /><span
+              ><i data-icon="bag"></i>Retirada na loja</span
+            ></label
+          >
+        </fieldset>
+        <label id="district"
+          >Bairro e cidade<input
+            type="text"
+            maxlength="100"
+            name="bairro"
+            placeholder="Ex. Centro, Embu das Artes…"
+            autocomplete="off"
+        /></label>
+        <p id="pickup" hidden>
+          Retirada na Rua Andrônico dos Prazeres Gonçalves, 28, Centro, Embu das Artes.
+        </p>
+        <div class="pair">
+          <label
+            >Data desejada<input name="data" type="date" max="9999-12-31" autocomplete="off"
+          /></label>
+          <label
+            >Seu nome<input
+              name="nome"
+              type="text"
+              maxlength="70"
+              autocomplete="given-name"
+              placeholder="Ex. Ana…"
+          /></label>
+        </div>
+        <label
+          >Observações<textarea
+            name="detalhes"
+            rows="2"
+            maxlength="460"
+            placeholder="Cores, flores preferidas ou mensagem para o cartão…"
+            autocomplete="off"
+          ></textarea>
+        </label>
+        <button type="submit" class="pill main">
+          <i data-icon="whatsapp"></i>Continuar no WhatsApp
+        </button>
+        <small
+          >Confira a mensagem e toque em Enviar no WhatsApp. A loja confirma os valores e a
+          disponibilidade.</small
+        >
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 78">
+ <g fill="#195039">
+  <path d="M35 76Q35 60 34 49L37 47L37 77Z"/>
+  <path d="M34 74C8 73 4 65 0 49Q23 49 34 71L11 56Z"/>
+  <path d="M37 74C65 72 65 59 70 49Q46 50 37 71L59 56Z"/>
+ </g>
+ <g transform="translate(35 30)" fill="#e96120">
+  <path transform="rotate(0)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(30)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(60)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(90)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(120)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(150)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(180)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(210)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(240)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(270)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(300)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <path transform="rotate(330)" d="M-2 -4Q-12 -29 -1 -29Q10 -29 2 -4Z"/>
+  <circle r="9" fill="#ffb534"/><circle r="6" fill="#783b19"/>
+ </g>
+</svg>

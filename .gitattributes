@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.jpg binary
+*.woff2 binary
+*.webp binary
+**/vendor/* linguist-vendored
+sites/eden/public/gsap.js linguist-vendored
+sites/eden/public/ScrollTrigger.js linguist-vendored
+**/fonts/* linguist-vendored

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Auto Escola Penha | Aulas de direção em Penha, SC</title>
+    <meta
+      name="description"
+      content="Quer tirar a CNH em Penha, Santa Catarina? Consulte valores de aulas de carro e moto e peça um orçamento pelo WhatsApp da Auto Escola Penha."
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#090f19" />
+    <link rel="icon" href="penha.svg" />
+    <link rel="preload" as="image" href="images/carro.webp" fetchpriority="high" />
+    <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="inicio">
+    <a href="#conteudo" class="skip">Ir para o conteúdo</a>
+    <header id="top">
+      <div class="wrap header-row">
+        <a class="brand" href="#inicio" title="Voltar ao início" translate="no"
+          ><img src="penha.svg" alt="" width="64" height="52" /><span
+            ><small>Auto Escola</small> Penha</span
+          ></a
+        >
+        <nav id="nav" aria-label="Principal">
+          <a href="#inicio" aria-current="location">Início</a><a href="#habilitacao">Habilitação</a
+          ><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a
+          ><a href="#contato">Contato</a>
+        </nav>
+        <div class="tools">
+          <a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." class="talk" data-chat
+            ><i data-icon="whatsapp"></i>WhatsApp</a
+          >
+          <button id="menu" class="round" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+            <i data-icon="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-label="Categorias de habilitação">
+        <div class="backdrop" aria-hidden="true">
+          <div class="scenes">
+            <img
+              class="active"
+              src="images/carro.webp"
+              width="1672"
+              height="941"
+              fetchpriority="high"
+              alt=""
+            />
+            <img src="images/moto.webp" width="1672" height="941" fetchpriority="low" alt="" />
+            <img src="images/dupla.webp" width="1672" height="941" fetchpriority="low" alt="" />
+          </div>
+        </div>
+        <div class="wrap stage">
+          <div class="copy">
+            <p class="place"><i data-icon="pin"></i>Penha, Santa Catarina</p>
+            <h1>
+              <span
+                >Sua CNH <span aria-hidden="true" class="flag"><i></i><i></i><i></i></span></span
+              ><span>começa aqui.</span>
+            </h1>
+            <p class="lead">
+              Aprenda a dirigir no seu ritmo. Escolha entre carro, moto ou os dois e peça seu orçamento.
+            </p>
+            <div class="actions">
+              <button class="primary" data-quote>Solicitar orçamento<i data-icon="external"></i></button
+              ><a class="how" href="#como-funciona">Como funciona<i data-icon="down"></i></a>
+            </div>
+          </div>
+          <div class="bottom">
+            <div class="vehicles" role="group" aria-label="Escolha o veículo para o orçamento">
+              <button data-vehicle="carro" aria-pressed="true"><i data-icon="car"></i>Carro</button>
+              <button data-vehicle="moto" aria-pressed="false"><i data-icon="bike"></i>Moto</button>
+              <button data-vehicle="dupla" aria-pressed="false">
+                <i data-icon="wheel"></i>Carro e moto
+              </button>
+            </div>
+            <div class="controls">
+              <div class="meter" aria-hidden="true">
+                <b id="position">01</b><span><i></i></span>03
+              </div>
+              <button class="round" data-step="-1" aria-label="Veículo anterior">
+                <i data-icon="left"></i>
+              </button>
+              <button class="round" data-step="1" aria-label="Próximo veículo">
+                <i data-icon="right"></i>
+              </button>
+            </div>
+            <span id="current" class="sr" role="status">Carro, categoria B</span>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section goals" id="habilitacao">
+        <div class="photo">
+          <img
+            src="images/aula.webp"
+            loading="lazy"
+            width="1536"
+            height="1024"
+            alt="Ilustração de uma aluna no banco do motorista durante uma aula acompanhada"
+          /><span
+            ><span aria-hidden="true" class="flag"><i></i><i></i><i></i></span
+          ></span>
+        </div>
+        <div class="choose">
+          <h2>O que você quer fazer?</h2>
+          <div id="goals"></div>
+          <noscript
+            ><a class="primary" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+              >Pedir orçamento no WhatsApp</a
+            ></noscript
+          >
+        </div>
+      </section>
+      <section id="como-funciona" class="route">
+        <div class="wrap section">
+          <h2>
+            Como funciona <span aria-hidden="true" class="flag"><i></i><i></i><i></i></span>
+          </h2>
+          <div class="track">
+            <div class="rail" aria-hidden="true"><div></div></div>
+            <ol>
+              <li>
+                <span>01</span>
+                <h3>Escolha a categoria</h3>
+                <p>
+                  Carro, moto ou ambos? Escolha o veículo e informe se quer sua primeira CNH, adicionar
+                  uma categoria ou praticar.
+                </p>
+              </li>
+              <li>
+                <span>02</span>
+                <h3>Monte seu pedido</h3>
+                <p>
+                  Indique o período em que pode fazer as aulas e se quer comparar pacotes. Para carro,
+                  você pode indicar o câmbio.
+                </p>
+              </li>
+              <li>
+                <span>03</span>
+                <h3>Converse com a equipe</h3>
+                <p>
+                  Confira a mensagem e toque em Enviar no WhatsApp. A escola responde com as opções, os
+                  valores e os próximos passos.
+                </p>
+              </li>
+            </ol>
+          </div>
+          <button class="primary" data-quote>Solicitar orçamento<i data-icon="external"></i></button>
+        </div>
+      </section>
+      <section id="duvidas" class="wrap section faq">
+        <div>
+          <h2>Dúvidas frequentes</h2>
+          <a class="text-link" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." data-chat
+            ><i data-icon="whatsapp"></i>Falar com a equipe</a
+          >
+        </div>
+        <div>
+          <details>
+            <summary>Quanto custa tirar a CNH?<i data-icon="plus"></i></summary>
+            <p>
+              O valor depende da categoria e das aulas que você pretende fazer. Pelo WhatsApp, peça a
+              comparação entre aulas avulsas e pacotes. Confirme quais taxas e exames são cobrados
+              separadamente.
+            </p>
+          </details>
+          <details>
+            <summary>Posso pedir aulas em carro automático?<i data-icon="plus"></i></summary>
+            <p>
+              Sim. Escolha a opção com carro e selecione “Automático” no orçamento. A equipe confirma as
+              opções e os horários disponíveis.
+            </p>
+          </details>
+          <details>
+            <summary>Já tenho habilitação. Qual opção escolho?<i data-icon="plus"></i></summary>
+            <p>
+              Para dirigir outro tipo de veículo, escolha “Adição de categoria”. Para treinar uma
+              habilidade na sua categoria atual, escolha “Aulas práticas” e conte o que deseja praticar.
+            </p>
+          </details>
+          <details>
+            <summary>Posso consultar horários antes de me matricular?<i data-icon="plus"></i></summary>
+            <p>
+              Sim. Indique no formulário se prefere manhã, tarde ou noite. A escola informa os horários
+              disponíveis antes de você decidir.
+            </p>
+          </details>
+          <details>
+            <summary>O orçamento já faz a matrícula?<i data-icon="plus"></i></summary>
+            <p>
+              O pedido abre uma conversa no WhatsApp. A matrícula e o agendamento das aulas são
+              combinados depois, diretamente com a equipe.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="contato">
+        <div class="wrap contact-row">
+          <div>
+            <h2>Auto Escola Penha</h2>
+            <address>
+              <i data-icon="pin"></i
+              ><span>Av. Eugênio Krause, 578, Centro<br />Penha, Santa Catarina</span>
+            </address>
+          </div>
+          <div class="channels">
+            <a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." data-chat
+              ><i data-icon="whatsapp"></i>WhatsApp<i data-icon="external"></i
+            ></a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Autoescola+Penha+Av.+Eug%C3%AAnio+Krause+578+Centro+Penha+SC"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-icon="pin"></i>Como chegar<i data-icon="external"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/autoescolapenha/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-icon="instagram"></i>@autoescolapenha<i data-icon="external"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-row">
+        <a class="brand" href="#inicio" title="Voltar ao início" translate="no"
+          ><img src="penha.svg" alt="" width="64" height="52" /><span
+            ><small>Auto Escola</small> Penha</span
+          ></a
+        >
+        <p>
+          Demonstração independente. As imagens geradas por IA são ilustrativas e não representam a frota
+          ou a equipe da escola.
+        </p>
+        <a class="round" href="#inicio" aria-label="Voltar ao início"><i data-icon="up"></i></a>
+      </div>
+    </footer>
+    <dialog id="quote" aria-labelledby="quote-title">
+      <button type="button" class="round" id="close" aria-label="Fechar">
+        <i data-icon="close"></i>
+      </button>
+      <h2 id="quote-title">Seu orçamento</h2>
+      <p>Escolha o que deseja consultar. Você pode ajustar tudo antes de enviar.</p>
+      <form method="dialog">
+        <label>Objetivo<select name="objetivo" autocomplete="off"></select></label>
+        <fieldset>
+          <legend>Veículo</legend>
+          <div id="options"></div>
+        </fieldset>
+        <div class="pair">
+          <label id="transmission"
+            >Câmbio do carro<select name="cambio" autocomplete="off">
+              <option value="">Sem preferência</option>
+              <option>Manual</option>
+              <option>Automático</option>
+            </select></label
+          >
+          <label
+            >Período<select name="turno" autocomplete="off">
+              <option value="">A combinar</option>
+              <option>Manhã</option>
+              <option>Tarde</option>
+              <option>Noite</option>
+            </select></label
+          >
+        </div>
+        <label
+          >Interesse em aulas<select name="aulas" autocomplete="off">
+            <option value="">Quero uma orientação</option>
+            <option>Comparar pacotes e aulas avulsas</option>
+            <option>Pacote de aulas</option>
+            <option>Aulas avulsas</option>
+          </select></label
+        >
+        <label
+          >Seu nome (opcional)<input
+            type="text"
+            name="nome"
+            maxlength="65"
+            placeholder="Ex. Ana…"
+            autocomplete="given-name"
+        /></label>
+        <label
+          >Observações (opcional)<textarea
+            name="notas"
+            rows="2"
+            maxlength="550"
+            placeholder="Dias disponíveis, dúvidas ou o que quer praticar…"
+            autocomplete="off"
+          ></textarea>
+        </label>
+        <button type="submit" class="primary"><i data-icon="whatsapp"></i>Continuar no WhatsApp</button>
+        <small
+          >Revise a mensagem e toque em Enviar. A escola confirma valores e disponibilidade pelo
+          WhatsApp.</small
+        >
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "auto-escola-penha",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.js",
+    "test": "node --test teste.js"
+  }
+}

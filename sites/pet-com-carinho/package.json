@@ -1,0 +1,8 @@
+{
+  "name": "pet-com-carinho",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node servidor.js"
+  }
+}

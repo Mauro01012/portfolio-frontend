@@ -1,0 +1,8 @@
+{
+  "name": "giga-eventos",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node servidor.js"
+  }
+}

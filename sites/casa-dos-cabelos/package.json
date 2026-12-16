@@ -1,0 +1,9 @@
+{
+  "name": "casa-dos-cabelos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.js",
+    "test": "node --test teste.js"
+  }
+}

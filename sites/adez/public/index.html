@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#221913" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Adez | Espaço de Eventos em Salvador, Bahia</title>
+    <meta
+      name="description"
+      content="Conheça o Espaço de Eventos Adez em Salvador. Veja ideias para seu casamento, aniversário ou evento corporativo e peça um orçamento pelo WhatsApp."
+    />
+    <link rel="icon" href="icone.svg" />
+    <link
+      rel="preload"
+      href="images/salao-vertical.webp"
+      media="(max-aspect-ratio: 4/5)"
+      as="image"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      href="images/salao.webp"
+      media="(aspect-ratio > 4/5)"
+      as="image"
+      fetchpriority="high"
+    />
+    <link rel="preload" href="fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="vendor/gsap.min.js"></script>
+    <script defer src="vendor/ScrollTrigger.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="inicio">
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <header id="top">
+      <div class="wrap top-row">
+        <a class="logo" href="#inicio" translate="no"
+          ><img src="adez.svg" width="212" height="57" alt="Adez" /><span>Espaço de eventos</span></a
+        >
+        <nav aria-label="Principal" id="nav">
+          <a href="#espaco">O espaço</a>
+          <a href="#eventos">Eventos</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#localizacao">Localização</a>
+        </nav>
+        <a class="outline talk" data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+          ><i data-icon="whatsapp"></i>Fale conosco</a
+        >
+        <button
+          id="menu"
+          class="round"
+          type="button"
+          aria-label="Menu"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          <i data-icon="menu"></i>
+        </button>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-label="Destaques do Adez">
+        <div class="panorama" aria-hidden="true">
+          <div id="scenes">
+            <picture
+              ><source media="(max-aspect-ratio: 4/5)" srcset="images/salao-vertical.webp" />
+              <img
+                src="images/salao.webp"
+                width="1672"
+                height="941"
+                fetchpriority="high"
+                class="active"
+                alt=""
+            /></picture>
+            <img src="images/festa.webp" width="1672" height="941" fetchpriority="low" alt="" />
+            <img src="images/brinde.webp" width="1672" height="941" fetchpriority="low" alt="" />
+            <img src="images/corporativo.webp" width="1672" height="941" fetchpriority="low" alt="" />
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="city">
+            <span aria-hidden="true"></span>Salvador, Bahia<span aria-hidden="true"></span>
+          </p>
+          <h1><span>A arte de</span> <em>celebrar.</em></h1>
+          <p class="lead">
+            Um espaço para casamentos, festas e eventos corporativos com até 230 convidados.
+          </p>
+          <div class="actions">
+            <button type="button" class="primary" data-quote>
+              Solicitar orçamento <i data-icon="external"></i>
+            </button>
+            <button type="button" class="outline" data-visit>
+              <i data-icon="calendar"></i>Agendar visita
+            </button>
+          </div>
+        </div>
+        <div class="wrap stage-foot">
+          <div class="navigation">
+            <button class="round" data-step="-1" aria-label="Imagem anterior">
+              <i data-icon="left"></i>
+            </button>
+            <button class="round" data-step="1" aria-label="Próxima imagem">
+              <i data-icon="right"></i>
+            </button>
+            <div class="meter" aria-hidden="true">
+              <b id="number">01</b>
+              <div><span></span></div>
+              04
+            </div>
+            <span id="announcement" class="sr" role="status">1 de 4. Salão à luz de velas</span>
+          </div>
+          <a class="scroll" href="#espaco" aria-label="Conheça o espaço"><i data-icon="down"></i></a>
+          <div class="reel" role="group" aria-label="Imagens da abertura"></div>
+        </div>
+      </section>
+      <section id="espaco" class="wrap block about">
+        <button class="picture arch" data-photo="mesa" aria-label="Ampliar detalhe de mesa posta">
+          <img
+            src="images/mesa.webp"
+            alt="Mesa posta com flores brancas e taças de cristal"
+            loading="lazy"
+            width="1122"
+            height="1402"
+          />
+          <span class="round"><i data-icon="expand"></i></span>
+        </button>
+        <div class="about-copy">
+          <p class="kicker">O espaço</p>
+          <h2>O salão, <em>à sua maneira.</em></h2>
+          <p>
+            Uma mesa longa para reunir a família ou uma pista livre para dançar? No Adez, você pode
+            alugar só o espaço e escolher quem vai cuidar do buffet, da música e da decoração.
+          </p>
+          <ul class="features">
+            <li>
+              <i data-icon="people"></i
+              ><span>Até 230 convidados<small>A capacidade varia conforme a montagem.</small></span>
+            </li>
+            <li><i data-icon="chair"></i>Mesas, cadeiras e espelhos</li>
+            <li><i data-icon="cloche"></i>Cozinha equipada e churrasqueira</li>
+          </ul>
+          <button data-visit class="link">Quero visitar o Adez<i data-icon="external"></i></button>
+        </div>
+      </section>
+      <section id="eventos" class="events">
+        <div class="wrap block event-grid">
+          <div class="choose">
+            <p class="kicker">Eventos</p>
+            <h2>O que vamos <em>celebrar?</em></h2>
+            <div id="occasions"></div>
+          </div>
+          <button
+            class="picture occasion"
+            data-photo="casamento"
+            aria-label="Ampliar inspiração de casamento"
+          >
+            <img
+              src="images/casamento.webp"
+              width="1536"
+              height="1024"
+              alt="Primeira dança dos noivos"
+              loading="lazy"
+            />
+            <span class="round"><i data-icon="expand"></i></span>
+          </button>
+        </div>
+      </section>
+      <section id="galeria" class="block wrap gallery">
+        <div class="gallery-heading">
+          <div>
+            <p class="kicker">Galeria</p>
+            <h2>Inspirações para <em>sua festa.</em></h2>
+          </div>
+          <p>Escolha uma imagem para ampliar e incluir a ideia no seu pedido de orçamento.</p>
+        </div>
+        <div id="mosaic"></div>
+        <p class="caption">Imagens ilustrativas. Peça à equipe fotos reais do salão e das montagens.</p>
+      </section>
+      <section id="duvidas" class="faq">
+        <div class="wrap block faq-grid">
+          <div>
+            <h2>Dúvidas <em>frequentes.</em></h2>
+            <a class="link" data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+              ><i data-icon="whatsapp"></i>Falar com a equipe</a
+            >
+          </div>
+          <div class="answers">
+            <details>
+              <summary>Quantas pessoas o espaço comporta?<i data-icon="plus"></i></summary>
+              <p>
+                A capacidade informada é de até 230 convidados. O número pode mudar com a disposição das
+                mesas, a pista de dança e o palco. Informe sua lista estimada ao pedir o orçamento.
+              </p>
+            </details>
+            <details>
+              <summary>Posso contratar só o salão?<i data-icon="plus"></i></summary>
+              <p>
+                Sim. Se já tiver buffet, decoração ou outros fornecedores em mente, conte à equipe para
+                combinar o acesso e os horários de montagem.
+              </p>
+            </details>
+            <details>
+              <summary>Preciso ter uma data definida?<i data-icon="plus"></i></summary>
+              <p>
+                Você pode deixar a data em branco e indicar um mês ou algumas opções nas observações. A
+                equipe verifica a disponibilidade pelo WhatsApp.
+              </p>
+            </details>
+            <details>
+              <summary>Como agendo uma visita?<i data-icon="plus"></i></summary>
+              <p>
+                Use o botão “Agendar visita” para sugerir uma data e um período. Aguarde a confirmação do
+                horário pelo WhatsApp antes de ir ao salão.
+              </p>
+            </details>
+            <details>
+              <summary>O orçamento já reserva a data?<i data-icon="plus"></i></summary>
+              <p>
+                O pedido inicia uma conversa com a equipe. A reserva depende da disponibilidade e das
+                condições de contratação combinadas com o Adez.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="localizacao" class="visit">
+        <img
+          class="visit-photo"
+          src="images/brinde.webp"
+          width="1672"
+          height="941"
+          alt=""
+          loading="lazy"
+        />
+        <div class="visit-inner">
+          <i data-icon="pin"></i>
+          <h2>Venha conhecer <em>o Adez.</em></h2>
+          <address>Av. Aliomar Baleeiro, km 12, Estrada Velha<br />Salvador, Bahia</address>
+          <div class="actions">
+            <button class="primary" data-visit><i data-icon="calendar"></i>Agendar visita</button>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Espa%C3%A7o+de+Eventos+ADEZ+Av+Aliomar+Baleeiro+km+12+Salvador+BA"
+              rel="noopener noreferrer"
+              target="_blank"
+              class="outline"
+              >Como chegar<i data-icon="external"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-row">
+          <a class="logo" href="#inicio" translate="no"
+            ><img src="adez.svg" width="212" height="57" alt="Adez" /><span>Espaço de eventos</span></a
+          >
+          <a href="#espaco">O espaço</a><a href="#eventos">Eventos</a><a href="#galeria">Galeria</a>
+          <a data-whatsapp href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+            ><i data-icon="whatsapp"></i>WhatsApp</a
+          >
+          <a class="round" href="#inicio" aria-label="Voltar ao início"><i data-icon="up"></i></a>
+        </div>
+        <small
+          >Demonstração independente para o Espaço de Eventos Adez. Imagens ilustrativas geradas por
+          IA.</small
+        >
+      </div>
+    </footer>
+    <dialog id="lightbox" aria-label="Galeria ampliada">
+      <button class="round close" data-close aria-label="Fechar galeria">
+        <i data-icon="close"></i>
+      </button>
+      <div class="viewer">
+        <button class="round" data-slide="-1" aria-label="Foto anterior">
+          <i data-icon="left"></i>
+        </button>
+        <figure>
+          <img id="full" width="1672" height="941" alt="" />
+          <figcaption id="photo-label" aria-live="polite"></figcaption>
+        </figure>
+        <button class="round" data-slide="1" aria-label="Próxima foto"><i data-icon="right"></i></button>
+      </div>
+      <button class="primary" id="inspire">
+        Orçar com esta inspiração <i data-icon="external"></i>
+      </button>
+    </dialog>
+    <dialog id="request" aria-labelledby="form-title">
+      <button class="round close" data-close aria-label="Fechar" type="button">
+        <i data-icon="close"></i>
+      </button>
+      <p class="kicker">Adez</p>
+      <h2 id="form-title">Seu orçamento</h2>
+      <p id="hint"></p>
+      <form method="dialog">
+        <div id="reference" hidden>
+          <img alt="" width="80" height="56" /><span></span
+          ><button class="round" id="remove" type="button" aria-label="Remover inspiração">
+            <i data-icon="close"></i>
+          </button>
+        </div>
+        <div class="pair" id="event-inputs">
+          <label>Tipo de evento<select name="tipo" autocomplete="off"></select></label>
+          <label
+            >Convidados<input
+              name="pessoas"
+              type="number"
+              min="1"
+              max="9999"
+              inputmode="numeric"
+              placeholder="Ex. 100…"
+              autocomplete="off"
+          /></label>
+        </div>
+        <small id="capacity" role="status" hidden
+          >O salão anuncia capacidade para até 230 pessoas. Confirme com a equipe se a montagem atende ao
+          seu grupo.</small
+        >
+        <div class="pair">
+          <label
+            ><span id="date-label">Data do evento</span
+            ><input type="date" name="data" autocomplete="off" max="9999-12-31"
+          /></label>
+          <label
+            >Período<select name="periodo" autocomplete="off">
+              <option>A combinar</option>
+              <option>Manhã</option>
+              <option>Tarde</option>
+              <option>Noite</option>
+            </select></label
+          >
+        </div>
+        <label
+          >Seu nome<input
+            name="nome"
+            maxlength="90"
+            placeholder="Como podemos chamar você?"
+            autocomplete="name"
+        /></label>
+        <label
+          >Observações<textarea
+            name="notas"
+            rows="2"
+            maxlength="700"
+            autocomplete="off"
+            placeholder="Conte um pouco sobre seus planos…"
+          ></textarea>
+        </label>
+        <button class="primary" type="submit"><i data-icon="whatsapp"></i>Continuar no WhatsApp</button>
+        <small
+          >Confira a mensagem e toque em Enviar. A equipe confirma a disponibilidade pelo
+          WhatsApp.</small
+        >
+      </form>
+    </dialog>
+  </body>
+</html>

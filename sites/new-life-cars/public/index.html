@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>New Life Cars | Centro automotivo em São Bernardo do Campo</title>
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Mecânica automotiva no Baeta Neves, em São Bernardo do Campo. Informe o modelo do carro e consulte a New Life Cars pelo WhatsApp.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="New Life Cars | Centro automotivo">
+  <meta property="og:description" content="Orçamento pelo WhatsApp em São Bernardo do Campo. Demonstração com imagens ilustrativas.">
+  <meta property="og:image" content="https://new-life-cars-demo.mauromoonwalk.workers.dev/images/pista.webp">
+  <link rel="icon" href="marca.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="orcamento.js">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/gsap.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body id="inicio">
+  <svg aria-hidden="true" class="defs" width="0" height="0"><defs><symbol id="i-wa" viewBox="0 0 24 24"><path d="M21.3 11.8a9.3 9.3 0 0 1-13.8 8.1L2 21.5l1.5-5.3a9.3 9.3 0 1 1 17.8-4.4Z"/><path fill="currentColor" stroke="none" d="M8.6 6.7c-.4 0-.8.1-1.1.5-.6.6-1.1 1.3-1.1 2.6 0 1.3 1 3.1 2.6 4.7 1.4 1.4 3 2.2 4.2 2.6 2.6.8 4.1-.4 4.3-2 0-.3 0-.6-.4-.8l-2.1-1.1c-.5-.2-.7-.1-.9.1l-.9 1.1c-.3.3-.5.2-.8.1a7.6 7.6 0 0 1-3.2-2.9c-.2-.3-.2-.5.1-.8l.8-1c.1-.3.1-.5-.1-.9l-.8-1.8c-.1-.3-.3-.4-.6-.4Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20.4 10c0 5.4-8.4 12-8.4 12S3.6 15.4 3.6 10a8.4 8.4 0 1 1 16.8 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path d="M3 12h18m-9-9v18"/></symbol>
+    <symbol id="i-go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 2.5H8l2.1 5.2c.2.6 0 1.1-.5 1.5l-1.7 1.5a15.5 15.5 0 0 0 5.6 5.5l1.6-1.9q.6-.7 1.5-.4l4 1.7q1 .3 1 1.5v2.3c-.2 1.6-1.7 2.5-3.5 2.1C10 20 4 14.4 2.6 6.4c-.5-2.1.4-3.8 2.4-3.9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="m3.5 12 2-6a2 2 0 0 1 2-1.2h9a2 2 0 0 1 2 1.2l2 6m-17 5v3m17-3v3M4 10.6h16c.9 0 1.5 1 1.5 2v3.1q0 1.5-1.5 1.5H4q-1.5 0-1.5-1.5v-3.1c0-1 .6-2 1.5-2Zm2 3.1h2m8 0h2M4 10 2 9m18 1 2-1"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.2a3 3 0 0 1 6 0c0 2.1-3 2.1-3 4.6m0 3h.01"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M21 5.8a5.9 5.9 0 0 1-7.4 7.4L6.4 20.5a2.2 2.2 0 1 1-3-3.1l7.2-7.2A5.8 5.8 0 0 1 18 2.8L14.4 6.5l3 3Z"/></symbol></defs></svg>
+  <a href="#main" class="skip">Ir ao conteúdo</a>
+  <header>
+    <div class="wrap top">
+      <a href="#inicio" class="brand" title="Voltar ao início"><img src="marca.svg" width="74" height="50" alt=""><span translate="no"><strong>New Life Cars</strong><small>Centro automotivo</small></span></a>
+      <nav id="nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="whatsapp" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=Ol%C3%A1%2C%20New%20Life%20Cars!%20Gostaria%20de%20falar%20com%20a%20oficina%20sobre%20meu%20carro."><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-wa"/></svg>WhatsApp</a>
+      <button type="button" class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-menu"/></svg><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Destaques da oficina" aria-roledescription="carrossel">
+      <div class="scenes">
+        <div class="scene active" aria-hidden="false"><img src="images/pista.webp" srcset="images/pista-p.webp 970w, images/pista.webp 1774w" sizes="(max-width: 760px) 150vw, 100vw" width="1774" height="887" alt="Cupê laranja na oficina com os faróis acesos" fetchpriority="high" draggable="false"></div>
+        <div class="scene" aria-hidden="true"><img src="images/disco.webp" srcset="images/disco-p.webp 970w, images/disco.webp 1774w" sizes="(max-width: 760px) 150vw, 100vw" width="1774" height="887" alt="Disco de freio e pinça laranja" fetchpriority="low" draggable="false"></div>
+        <div class="scene" aria-hidden="true"><img src="images/oleo.webp" srcset="images/oleo-p.webp 970w, images/oleo.webp 1774w" sizes="(max-width: 760px) 150vw, 100vw" width="1774" height="887" alt="Troca de óleo do motor" fetchpriority="low" draggable="false"></div>
+      </div>
+      <div class="wrap opening">
+        <div class="intro">
+          <p class="location"><i class="tracks" aria-hidden="true"></i>Baeta Neves <span>/</span> São Bernardo do Campo</p>
+          <div class="legend" aria-live="polite" aria-atomic="true">
+            <h1><span>Mecânica</span> <span>de precisão.</span></h1>
+            <p class="lead">Da troca de óleo à revisão completa, fale direto com a equipe que cuida do seu carro.</p>
+          </div>
+          <div class="actions">
+            <button type="button" class="primary" data-cotar aria-haspopup="dialog">Pedir orçamento<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+            <a class="textlink" href="#servicos">Ver serviços<svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="sequence">
+            <button class="step prev" aria-label="Destaque anterior"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+            <button class="step next" aria-label="Próximo destaque"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+            <div class="counter" aria-hidden="true"><span class="current">01</span><span class="rail"><i></i></span>03</div>
+          </div>
+          <div class="previews" role="group" aria-label="Escolher destaque">
+            <button type="button" class="preview" aria-label="Mecânica geral" aria-pressed="true"><img src="images/pista-p.webp" alt="" width="970" height="485" fetchpriority="low" draggable="false"></button>
+            <button type="button" class="preview" aria-label="Freios" aria-pressed="false"><img src="images/disco-p.webp" alt="" width="970" height="485" fetchpriority="low" draggable="false"></button>
+            <button type="button" class="preview" aria-label="Troca de óleo" aria-pressed="false"><img src="images/oleo-p.webp" alt="" width="970" height="485" fetchpriority="low" draggable="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="service-strip" id="servicos" aria-label="Pedir orçamento por serviço">
+      <div class="wrap catalog">
+        <button class="product" data-item="4" data-cotar aria-label="Revisão geral, pedir orçamento" aria-haspopup="dialog"><svg class="part" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7h-6a3 3 0 0 0-3 3v30a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3V10a3 3 0 0 0-3-3h-6M17 6h4a3 3 0 0 1 6 0h4v5H17V6Zm-1 19 5 5 11-11M16 36h16"/></svg><span>Revisão geral</span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+        <button class="product" data-item="0" data-cotar aria-label="Óleo e filtros, pedir orçamento" aria-haspopup="dialog"><svg class="part" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 18h17l6 6 9-5 2 4-12 10-4 7H9L5 24h7zm-3 4-6-3v-6h8l5 5m6 0v-6m-6 0h12M11 30h12"/><path d="M42 30c0 1-3.1 5.1-3.1 7A3.1 3.1 0 0 0 45 37c0-2-3-6-3-7Z"/></svg><span>Óleo e filtros</span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+        <button class="product" data-item="1" data-cotar aria-label="Freios, pedir orçamento" aria-haspopup="dialog"><svg class="part" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 5.7a18.5 18.5 0 1 0 22.3 22M20 11.4A13.5 13.5 0 1 0 37 27.5M25 3v12a9.5 9.5 0 0 1 8 9h12C45 12.4 36 3.5 25 3Z"/><circle cx="24" cy="24" r="5"/><path d="M30 9a15 15 0 0 1 9 9M16 23l-.3 1m8.3 8v1m-6-3 .2.2"/></svg><span>Freios</span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+        <button class="product" data-item="2" data-cotar aria-label="Suspensão, pedir orçamento" aria-haspopup="dialog"><svg class="part" viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="20.5" y="2" width="7" height="7" rx="3.5"/><rect x="20.5" y="39" width="7" height="7" rx="3.5"/><path d="M15 10h18m-18 27h18M18 10v3m12-3v2m-6 17v8M15 16l18-3m-18 8 18-3m-18 8 18-3m-18 8 18-3"/></g></svg><span>Suspensão</span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+        <button class="product" data-item="3" data-cotar aria-label="Motor, pedir orçamento" aria-haspopup="dialog"><svg class="part" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h6l4-5h12v5h5v5h4v-5h5v19h-5v-5h-4v7H18l-6-6H8V16ZM24 11V6m-6 0h12M8 23H3m0-6v13"/><path d="m24 19-5 6h8l-5 6"/></svg><span>Motor</span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+      </div>
+    </section>
+    <section class="diagnostic" aria-labelledby="question">
+      <div class="wrap detective">
+        <div class="guide">
+          <h2 id="question">O que você notou <br>no seu carro<i>?</i></h2>
+          <p>Escolha o que mais se parece com o seu caso. Se preferir, descreva do seu jeito no pedido.</p>
+          <div class="symptoms">
+            <button class="symptom" type="button" data-cotar data-item="5" aria-haspopup="dialog"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg>Barulho ao frear</button>
+            <button class="symptom" type="button" data-cotar data-item="5" aria-haspopup="dialog"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg>Vibração no volante</button>
+            <button class="symptom" type="button" data-cotar data-item="5" aria-haspopup="dialog"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg>Luz acesa no painel</button>
+            <button class="symptom" type="button" data-cotar data-item="5" aria-haspopup="dialog"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg>Barulho em lombadas</button>
+            <button class="symptom" type="button" data-cotar data-item="5" aria-haspopup="dialog"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg>Dificuldade na partida</button>
+          </div>
+          <button class="textlink other" data-cotar data-item="5" aria-haspopup="dialog">Descrever outro problema<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-go"/></svg></button>
+        </div>
+        <div class="map">
+        <div class="show">
+          <div class="vehicle" role="group" aria-label="Selecione uma parte do carro para pedir um orçamento">
+            <img src="images/carro.webp" srcset="images/carro-p.webp 836w, images/carro.webp 1672w" sizes="(max-width: 760px) 100vw, 52vw" width="1672" height="941" alt="Cupê laranja com pontos clicáveis no capô e nas rodas" loading="lazy" draggable="false">
+            <button type="button" class="point p3" data-cotar data-item="3" aria-haspopup="dialog" aria-label="Pedir orçamento de motor"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></span><b>Motor</b></button>
+            <button type="button" class="point p1" data-cotar data-item="1" aria-haspopup="dialog" aria-label="Pedir orçamento de freios"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></span><b>Freios</b></button>
+            <button type="button" class="point p2" data-cotar data-item="2" aria-haspopup="dialog" aria-label="Pedir orçamento de suspensão"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></span><b>Suspensão</b></button>
+          </div>
+        </div>
+
+          <p><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg> Toque nos pontos para pedir um orçamento por peça.</p>
+        </div>
+      </div>
+    </section>
+    <section id="como">
+      <div class="wrap how">
+        <div class="photo"><img src="images/oficina.webp" srcset="images/oficina-p.webp 600w, images/oficina.webp 1200w" sizes="(max-width:760px) 90vw, 46vw" alt="Profissional trabalhando no motor de um carro" width="1200" height="960" loading="lazy"></div>
+        <div>
+          <h2>Como pedir seu<br> orçamento<i>.</i></h2>
+          <ol>
+           <li><strong>Escolha o serviço</strong><p>Selecione uma ou mais opções ou descreva o que está acontecendo com seu carro.</p></li>
+           <li><strong>Conte qual é o seu carro</strong><p>Informe o modelo, o ano e a quilometragem, se souber.</p></li>
+           <li><strong>Envie pelo WhatsApp</strong><p>Revise a mensagem pronta e toque em enviar. Converse com a equipe sobre valores e horários.</p></li>
+          </ol>
+          <button type="button" class="primary" data-cotar aria-haspopup="dialog" >Pedir orçamento<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-go"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="duvidas" class="wrap faq">
+      <h2>Dúvidas<br> frequentes<i>.</i></h2>
+      <div><details><summary>Posso pedir um orçamento sem saber qual é o problema?<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></summary><p>Sim. Escolha “Outro ou não sei” e descreva o que percebeu no carro. Conte quando começou e em que situação acontece. A oficina pode pedir uma avaliação presencial.</p></details>
+      <details><summary>Preciso informar a placa do carro?<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></summary><p>Não. Se souber, informe o modelo, o ano e a quilometragem. A equipe pode pedir mais detalhes durante a conversa.</p></details>
+      <details><summary>Posso mandar uma foto ou vídeo?<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></summary><p>Sim. Abra a conversa pelo botão de orçamento e anexe a foto ou o vídeo no próprio WhatsApp.</p></details>
+      <details><summary>Como confirmo o valor e o horário?<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-more"/></svg></summary><p>A equipe informa o que precisa avaliar, os valores e os horários disponíveis pelo WhatsApp. Combine a visita com a oficina antes de sair.</p></details></div>
+    </section>
+    <section id="contato" class="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Fale com a oficina<i>.</i></h2>
+          <p class="contact-sub">Confirme o horário e a localização antes de vir.</p>
+          <div class="contact-links">
+            <a class="primary" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-wa"/></svg>WhatsApp</a>
+          </div>
+        </div>
+        <div class="place">
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-pin"/></svg>
+          <address>Rua Giacinto Tognato, Baeta Neves<br>São Bernardo do Campo, SP</address>
+          <a class="textlink" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=Ol%C3%A1%2C%20New%20Life%20Cars!%20Podem%20me%20passar%20a%20localiza%C3%A7%C3%A3o%20da%20oficina%20e%20confirmar%20o%20hor%C3%A1rio%20de%20atendimento%3F"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-go"/></svg>Confirmar localização e horário</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot"><a href="#inicio" class="brand" title="Voltar ao início"><img src="marca.svg" width="74" height="50" alt=""><span translate="no"><strong>New Life Cars</strong><small>Centro automotivo</small></span></a><p>Demonstração com imagens ilustrativas geradas por IA. Consulte a oficina sobre serviços e disponibilidade.</p><a class="textlink" href="#inicio">Voltar ao início<svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" focusable="false"><use href="#i-arrow"/></svg></a></div>
+  </footer>
+  <dialog aria-labelledby="titulo" aria-describedby="instrucoes">
+    <div class="sheet">
+      <div class="cap"><h2 id="titulo" tabindex="-1" autofocus>Seu orçamento<i>.</i></h2><button class="close" aria-label="Fechar orçamento" type="button"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-close"/></svg></button></div>
+      <p id="instrucoes">Preencha o que souber. Você pode escolher mais de um serviço.</p>
+      <form autocomplete="off" novalidate>
+        <fieldset><legend>Qual serviço você procura?</legend>
+          <div class="choices"><label class="choice"><input type="checkbox" name="servicos" value="Óleo e filtros"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Óleo e filtros</span></label>
+          <label class="choice"><input type="checkbox" name="servicos" value="Freios"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Freios</span></label>
+          <label class="choice"><input type="checkbox" name="servicos" value="Suspensão"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Suspensão</span></label>
+          <label class="choice"><input type="checkbox" name="servicos" value="Motor"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Motor</span></label>
+          <label class="choice"><input type="checkbox" name="servicos" value="Revisão geral"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Revisão geral</span></label>
+          <label class="choice"><input type="checkbox" name="servicos" value="Outro ou não sei"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-check"/></svg>Outro ou não sei</span></label></div>
+        </fieldset>
+        <div class="fields">
+          <label>Marca e modelo<input type="text" name="modelo" placeholder="Ex. Honda Fit…" maxlength="75" spellcheck="false"></label>
+          <label>Ano<input name="ano" type="text" maxlength="9" placeholder="Ex. 2019…" inputmode="numeric" aria-describedby="anoErro"><span class="error" id="anoErro"></span></label>
+          <label>Seu nome<input name="nome" type="text" maxlength="60" autocomplete="given-name" placeholder="Como se chama…"></label>
+          <label>Quilometragem<input name="km" type="text" inputmode="numeric" maxlength="10" placeholder="Ex. 75.000…" aria-describedby="kmErro"><span class="error" id="kmErro"></span></label>
+          <label class="full">O que está acontecendo?<textarea name="relato" rows="3" maxlength="550" placeholder="Ex. Ouço um barulho quando passo em lombadas…"></textarea></label>
+        </div>
+        <button type="submit" class="primary"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-wa"/></svg>Pedir orçamento pelo WhatsApp</button>
+        <p class="note" role="status">Confira a mensagem no WhatsApp antes de enviar.</p>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>

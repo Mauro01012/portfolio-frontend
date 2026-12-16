@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-frontend",
+  "private": true,
+  "type": "module",
+  "description": "12 projetos front-end com formulários de orçamento e catálogos interativos.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/iniciar.js",
+    "test": "node --test \"sites/*/teste.js\" scripts/servidores.test.js"
+  }
+}
