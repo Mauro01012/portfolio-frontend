@@ -6,6 +6,7 @@ node_modules/
 dados/
 arquivo/
 coverage/
+dist/
 playwright-report/
 test-results/
 *.log

@@ -1,0 +1,110 @@
+@font-face {
+  font-family: Manrope;
+  src: url(shark-ct/fonts/manrope.woff2) format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  --ink: #0c1727;
+  --text: #485669;
+  --blue: #204bba;
+  --line: #dce2eb;
+  background: #f9fafc;
+  color: var(--ink);
+  font-family: Manrope, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: auto; width: min(91%, 1312px); }
+button, a { color: inherit; font: inherit; }
+a { text-decoration: none; }
+button { background: none; border: 0; cursor: pointer; }
+svg {
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+svg.icones, .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+header, .autor, header a, .barra, .filtros, .formatos, button, h2, .codigo, footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header, .barra, footer { justify-content: space-between; }
+header { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.autor strong { font-size: 1.4rem; letter-spacing: -.055em; font-weight: 800; }
+.autor span { color: var(--text); font-size: .92rem; font-weight: 550; padding-left: 7px; }
+header a, footer a { font-weight: 740; font-size: .97rem; }
+h1 {
+  margin: clamp(34px, 4vw, 62px) 0 24px;
+  font-weight: 750;
+  font-size: clamp(2.7rem, 5vw, 5rem);
+  line-height: 1.09;
+  letter-spacing: -.07em;
+}
+.barra { margin: 0 0 26px; flex-wrap: wrap; gap: 16px; }
+button { font-weight: 660; color: var(--text); padding: 0; min-height: 42px; }
+.filtros { gap: clamp(16px, 2.25vw, 38px); }
+.filtros button { border-bottom: 2px solid transparent; gap: .35em; }
+.filtros button[aria-pressed="true"] { color: var(--blue); border-color: currentColor; }
+.filtros small { align-self: flex-start; margin-top: 5px; font-size: .72em; }
+.formatos { border-radius: 10px; padding: 4px; background: #e9edf4; gap: 4px; }
+.formatos button { font-size: .88rem; padding: 0 14px; min-height: 36px; border-radius: 7px; gap: 7px; }
+.formatos button[aria-pressed="true"] { color: white; background: var(--ink); }
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 54px clamp(24px, 2.6vw, 42px);
+}
+.demo { display: block; }
+.tela {
+  overflow: hidden;
+  aspect-ratio: 1440 / 900;
+  border-radius: 12px;
+  background: #e9edf4;
+  outline: 1px solid #0c172717;
+  outline-offset: -1px;
+}
+.tela img { display: block; width: 100%; height: 100%; object-fit: contain; }
+h2 { margin: 17px 0 6px; font-size: clamp(1.28rem, 1.85vw, 1.7rem); letter-spacing: -.04em; line-height: 1.25; }
+h2 svg { width: .86em; height: .86em; flex-shrink: 0; stroke-width: 2; }
+p { margin: 0; color: var(--text); font-size: .99rem; font-weight: 500; line-height: 1.6; text-wrap: pretty; }
+.codigo { font-size: .92rem; color: var(--blue); font-weight: 720; width: fit-content; min-height: 40px; margin-top: 3px; gap: 7px; }
+.celular { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.celular .tela { aspect-ratio: 390 / 844; border-radius: 20px; }
+.celular h2 { font-size: 1.25rem; }
+.celular p { font-size: .92rem; }
+footer { margin-top: 60px; padding: 28px 0 38px; border-top: 1px solid var(--line); gap: 30px; }
+footer p { max-width: 68ch; font-size: .9rem; }
+footer a { flex-shrink: 0; }
+a:hover, .filtros button:hover, .formatos button[aria-pressed="false"]:hover { color: var(--blue); }
+.codigo:hover, footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+[hidden] { display: none; }
+@media (max-width: 1000px) {
+  .celular { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .autor span { display: none; }
+  header { padding: 17px 0; }
+  .projetos { grid-template-columns: 1fr; row-gap: 29px; }
+  .celular { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .celular p { display: none; }
+  .celular h2 { font-size: 1.01rem; margin: 12px 0 0; gap: 4px; }
+  .celular .tela { border-radius: 10px; }
+  .barra { margin-bottom: 19px; gap: 15px; }
+  .filtros { gap: 0; justify-content: space-between; width: 100%; }
+  .filtros button { font-size: clamp(.86rem, 3.7vw, 1rem); gap: 3px; }
+  .formatos { width: 100%; }
+  .formatos button { flex: 1; justify-content: center; }
+  h1 { margin: 30px 0 14px; }
+  h2 { margin-top: 14px; }
+  footer { flex-direction: column; align-items: flex-start; gap: 18px; margin-top: 40px; }
+}
+@media (max-width: 360px) {
+  .filtros small, .celular h2 svg { display: none; }
+  .formatos button { padding-inline: 5px; }
+}

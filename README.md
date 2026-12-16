@@ -1,5 +1,7 @@
 # Mauro · Portfólio front-end
 
+**[Explorar os 12 sites](https://mauro01012.github.io/portfolio-frontend/)** · [Testes e publicação](https://github.com/Mauro01012/portfolio-frontend/actions/workflows/portfolio.yml)
+
 12 projetos responsivos em **HTML, CSS e JavaScript**. Cada um explora uma forma de transformar as escolhas de quem visita o site em um pedido de orçamento pelo WhatsApp.
 
 Na [New Life Cars](sites/new-life-cars/), o motorista pode apontar uma peça no carro ou descrever um sintoma. No [Cantinho das Flores](sites/cantinho-das-flores/), a escolha começa pela ocasião e termina com a opção de entrega ou retirada.
@@ -90,7 +92,7 @@ Na [New Life Cars](sites/new-life-cars/), o motorista pode apontar uma peça no 
   <a href="sites/casa-dos-cabelos/"><img src="previas/casa-dos-cabelos.jpg" alt="Página inicial de Casa dos Cabelos e das Perucas no computador" width="100%"></a>
   <br><strong>Casa dos Cabelos e das Perucas</strong><br>
   Catálogo de modelos com favoritos e pedido de visita.<br><br>
-  <a href="sites/casa-dos-cabelos/">Código</a> · <a href="previas/casa-dos-cabelos-mobile.jpg">Celular</a> · <a href="sites/casa-dos-cabelos/#executar">Rodar localmente</a>
+  <a href="sites/casa-dos-cabelos/">Código</a> · <a href="previas/casa-dos-cabelos-mobile.jpg">Celular</a> · <a href="https://mauro01012.github.io/portfolio-frontend/casa-dos-cabelos/">Ver site</a>
 </td>
 </tr>
 </table>
@@ -111,7 +113,11 @@ Abra [localhost na porta 4198](http://127.0.0.1:4198/) para ver a New Life Cars.
 npm start -- cantinho-das-flores
 ```
 
-**Para testar o orçamento**, use a versão local. Ela prepara a mensagem e deixa o destinatário em aberto. Os links da galeria levam às demonstrações na Cloudflare, que podem abrir contatos comerciais reais. O envio depende da confirmação no WhatsApp.
+**Para testar o orçamento**, abra a [galeria no GitHub Pages](https://mauro01012.github.io/portfolio-frontend/) ou use a versão local. Ambas deixam o destinatário em aberto. Os links para a Cloudflare nos projetos podem abrir contatos comerciais reais. O envio depende da confirmação no WhatsApp.
+
+## Publicar a galeria
+
+O comando `npm run build` gera a galeria em `dist/` com os arquivos públicos dos 12 sites e as prévias de computador e celular. Execute `node scripts/verificar-galeria.js` para conferir caminhos e arquivos. O [fluxo do GitHub Actions](.github/workflows/portfolio.yml) roda os testes e gera a galeria em cada pull request. Na branch `main`, também publica o resultado no GitHub Pages quando as verificações passam.
 
 ## Decisões de implementação
 

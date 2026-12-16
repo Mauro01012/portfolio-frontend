@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projetos web de Mauro. Explore os sites, compare as versões para computador e celular e veja o código no GitHub.">
+  <title>Mauro · Projetos web</title>
+  <link rel="icon" href="m.svg">
+  <link rel="preload" href="shark-ct/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="galeria.css">
+  <script src="galeria.js" defer></script>
+</head>
+<body>
+  <svg class="icones" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="abrir" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="codigo" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5m12-10 5 5-5 5M14 3l-4 18"/></symbol>
+  </svg>
+  <header id="topo">
+    <div class="autor"><img width="34" height="34" alt="" src="m.svg"><strong>Mauro</strong>
+      <span>Desenvolvedor de software</span>
+    </div>
+    <a href="https://github.com/Mauro01012">GitHub <svg aria-hidden="true"><use href="#abrir"/></svg></a>
+  </header>
+  <main>
+    <h1>Projetos web</h1>
+    <div class="barra" hidden>
+      <div class="filtros" role="group" aria-label="Filtrar por área">
+        <button aria-pressed="true" data-filtro="">Todos</button>
+        <button aria-pressed="false" data-filtro="Serviços">Serviços</button>
+        <button aria-pressed="false" data-filtro="Eventos">Eventos</button>
+        <button aria-pressed="false" data-filtro="Lojas">Lojas</button>
+      </div>
+      <div class="formatos" role="group" aria-label="Formato das prévias">
+        <button aria-pressed="true" data-formato="computador">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Computador
+        </button>
+        <button aria-pressed="false" data-formato="celular">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="1" width="14" height="22" rx="3"/><path d="M11 19h2"/></svg>Celular
+        </button>
+      </div>
+    </div>
+    <span role="status" class="sr"></span>
+    <div class="projetos"><!-- projetos --></div>
+  </main>
+  <footer>
+    <p>Estudos de interface com imagens ilustrativas e apoio de IA. Os pedidos de orçamento abrem o WhatsApp sem um contato predefinido.</p>
+    <a href="#topo">Voltar ao topo</a>
+  </footer>
+</body>
+</html>

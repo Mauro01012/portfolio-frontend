@@ -1967,7 +1967,7 @@ html.keys * {
   color: white;
   background:
     linear-gradient(90deg, #050505 0%, #040404db 43%, #0005),
-    url(/images/pista.webp) 65% center / cover;
+    url(images/pista.webp) 65% center / cover;
 }
 .missing main {
   padding-block: 60px;

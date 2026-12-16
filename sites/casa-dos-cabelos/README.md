@@ -1,6 +1,6 @@
 # Casa dos Cabelos e das Perucas
 
-Demonstração local · [Prévia no celular](../../previas/casa-dos-cabelos-mobile.jpg) · [Voltar ao portfólio](../../README.md)
+[Ver demonstração](https://mauro01012.github.io/portfolio-frontend/casa-dos-cabelos/) · [Prévia no celular](../../previas/casa-dos-cabelos-mobile.jpg) · [Voltar ao portfólio](../../README.md)
 
 Catálogo de modelos com favoritos e pedido de visita.
 

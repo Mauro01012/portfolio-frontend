@@ -7,6 +7,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "build": "node scripts/galeria.js",
     "start": "node scripts/iniciar.js",
     "test": "node --test \"sites/*/teste.js\" scripts/servidores.test.js"
   }
